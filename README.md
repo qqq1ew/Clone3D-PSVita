@@ -32,19 +32,5 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
 ### Relay Server (`vitaport_relay`)
-Cross-platform C++17 TCP relay server with UPnP IGD support and multi-slot rooms (`2..16` slots).
-
-**Windows (MinGW-w64):**
-```powershell
-g++ -std=c++17 -O2 -Wall -Wextra server/main.cpp -o build/vitaport_relay.exe -lws2_32 -static
-```
-
-**Linux:**
-```bash
-g++ -std=c++17 -O2 -Wall -Wextra server/main.cpp -o vitaport_relay
-```
-
-Run on default port `7777` or specify a custom port / Запуск на порту `7777` или другом:
-```bash
-./vitaport_relay 8888
-```
+The relay server for online multiplayer is hosted in a separate repository / Сервер для мультиплеера находится в отдельном репозитории:
+👉 https://github.com/qqq1ew/VitaPort-Relay
