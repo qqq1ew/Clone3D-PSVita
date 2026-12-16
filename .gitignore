@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+*.o
+*.elf
+*.velf
+*.self
+*.vpk
+*.exe
+*.log
+
+# Copyrighted / extracted game assets & decompiled reference
+decompiled/
+resources/unpacked/
+*.jar
+
+# Reference repos & local toolchains
+refs/
+mingw64/
