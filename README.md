@@ -34,3 +34,27 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 ### Relay Server (`vitaport_relay`)
 The relay server for online multiplayer is hosted in a separate repository / Сервер для мультиплеера находится в отдельном репозитории:
 👉 https://github.com/qqq1ew/VitaPort-Relay
+
+## 🤖 Development & AI Transparency
+
+All source code in this repository was generated with the assistance of multiple AI models. My role as the repository author is to define the tasks and requirements, assemble the implementation, and test the result on real PS Vita hardware.
+
+## Libraries and licenses
+
+| Library / component | Licence | Usage |
+|---|---|---|
+| [VitaSDK](https://vitasdk.org/) | See the VitaSDK licence and the licences of its individual components | PS Vita compiler toolchain and system headers/stubs |
+| PS Vita system libraries (`SceDisplay`, `SceGxm`, `SceCtrl`, `SceTouch`, `SceAudio`, `SceNet`, and others) | Sony/proprietary software licences; used through VitaSDK | Native Vita graphics, input, audio, networking, and system services |
+| `stb_image` | Public Domain / MIT (dual-licensed) | Referenced image-loading dependency |
+| vitaGL/FluxGL | Not used | This port uses VitaSDK/SceGxm directly |
+| SDL2 | Not used | This port does not depend on SDL2 |
+
+The project does not include vitaGL, FluxGL, or SDL2. Third-party components retain their own licences.
+
+## Assets and copyright
+
+This repository does not include extracted or redistributed copyrighted game assets. The original `Clone 3D` / Net Lizard JAR is required: use a file obtained from a **legally licensed copy** of the game and place it at `ux0:data/Clone3D/`. The JAR is loaded and unpacked at runtime; it is not distributed by this repository.
+
+## Licence
+
+The project source is licensed under the GNU General Public License v3.0 or later. See [LICENSE](LICENSE).
